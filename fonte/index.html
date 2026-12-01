@@ -17,10 +17,10 @@
 <body>
   <a class="skip" href="#story">Ir para o conteúdo</a>
   <!-- Loading: some quando a cena 3D estiver pronta -->
-  <div id="loader" role="status" aria-live="polite">
+  <div id="loader">
     <div class="loader__inner">
-      <p class="loader__name">Yutyrannus</p>
-      <p class="loader__count"><span id="loader-num">0</span><small>%</small></p>
+      <p class="loader__name" role="status">Carregando o Yutyrannus</p>
+      <p class="loader__count" aria-hidden="true"><span id="loader-num">0</span><small>%</small></p>
       <div class="loader__bar"><i id="loader-bar"></i></div>
     </div>
   </div>
@@ -30,15 +30,15 @@
   <div class="ghosts" aria-hidden="true">
     <span data-ghost="2">9 m</span><span data-ghost="3">5×</span><span data-ghost="4">Penas</span><span data-ghost="5">Crânio</span><span data-ghost="6">3 dedos</span><span data-ghost="7">125 Ma</span>
   </div>
-  <canvas id="gl" aria-hidden="true"></canvas>
+  <canvas id="gl" role="img" aria-label="Modelo 3D ilustrativo do Yutyrannus. Ele acompanha a rolagem: gira, se aproxima e muda de pose em cada capítulo."></canvas>
   <div class="grain" aria-hidden="true"></div>
 
   <!-- anotações de anatomia: o JS prende cada uma a um ponto do corpo do dino (ver src/scene.js, ANCHORS) -->
   <div class="callouts">
-    <p class="callout" data-callout="feathers" data-in="4"><i></i><span>Filamentos simples</span></p>
-    <p class="callout" data-callout="crest" data-in="5"><i></i><span>Crista nasal</span></p>
-    <p class="callout callout--down" data-callout="teeth" data-in="5"><i></i><span>Dentes serrilhados</span></p>
-    <p class="callout callout--down" data-callout="hand" data-in="6"><i></i><span>Três dedos</span></p>
+    <p class="callout" data-callout="feathers" data-in="4" aria-hidden="true"><i></i><span>Filamentos simples</span></p>
+    <p class="callout" data-callout="crest" data-in="5" aria-hidden="true"><i></i><span>Crista nasal</span></p>
+    <p class="callout callout--down" data-callout="teeth" data-in="5" aria-hidden="true"><i></i><span>Dentes serrilhados</span></p>
+    <p class="callout callout--down" data-callout="hand" data-in="6" aria-hidden="true"><i></i><span>Três dedos</span></p>
   </div>
 
   <header class="top">
@@ -82,7 +82,7 @@
         <p class="num" data-reveal><span data-count="9">9</span><small>m</small></p>
         <h2 data-reveal>Um predador de nove metros.</h2>
         <p data-reveal>Os maiores exemplares conhecidos chegavam a cerca de 9&nbsp;m de comprimento e uns 1,4&nbsp;t. Esses números são <b class="est">estimativas</b> feitas a partir de três esqueletos quase completos.</p>
-        <p class="meta" data-reveal><i>Yutyrannus huali</i>: “tirano emplumado” e “belo” (do mandarim)</p>
+        <p class="meta" data-reveal><i>Yutyrannus huali</i>: “tirano emplumado” (do mandarim <i>yǔ</i>, pena, e do latim <i>tyrannus</i>) e “belo” (do mandarim <i>huali</i>)</p>
       </div>
     </section>
 

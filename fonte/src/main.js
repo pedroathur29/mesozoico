@@ -301,7 +301,7 @@ function frame(now) {
       const left = a.x > innerWidth * 0.62; // perto da borda direita, o rótulo abre para a esquerda
       if (left !== c.left) { c.left = left; c.el.classList.toggle('callout--left', left); }
     }
-    if (on !== c.on) { c.on = on; c.el.classList.toggle('is-on', on); }
+    if (on !== c.on) { c.on = on; c.el.classList.toggle('is-on', on); c.el.setAttribute('aria-hidden', String(!on)); }
   }
   monitor.tick(now);
   if (p0) { const i = gl.renderer.info; PROF.rows.push({ y: Math.round(y), estado: p1 - p0, cores: p2 - p1, anim: p4 - p3, desenho: p5 - p4, resto: performance.now() - p5, chamadas: i.render.calls, tri: i.render.triangles, prog: i.programs.length }); }

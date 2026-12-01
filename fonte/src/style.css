@@ -175,14 +175,18 @@ h2 .w > span { display: inline-block; transform: translateY(108%); transition: t
 /* ---------- celular ---------- */
 /* texto embaixo e dino em cima: celulares, tablets em pé e janelas quase quadradas (mesmo critério de src/scene.js) */
 @media (max-aspect-ratio: 29/20), (max-width: 760px) {
-  .top__nav { display: none; }
+  /* índice dos capítulos no celular: uma faixa rolável logo abaixo da marca, em vez de sumir */
+  .top { flex-wrap: wrap; row-gap: 8px; }
+  .top__nav { order: 3; width: 100%; overflow-x: auto; gap: 18px; padding-bottom: 2px; scrollbar-width: none; font-size: 11px; }
+  .top__nav::-webkit-scrollbar { display: none; }
+  .top__era { font-size: 11px; }
   .dots { display: none; }
   .copy { top: 50svh; padding-top: 2vh; width: 100%; min-height: 50svh; } /* ocupa a metade de baixo inteira, para o véu ir até o fim da tela */
   .copy > * { max-width: 620px; }
   .copy--right { margin-left: 0; }
   .copy .num { font-size: clamp(56px, 19vw, 100px); }
   h2 { font-size: clamp(24px, 7vw, 36px); }
-  .copy p { font-size: 14px; max-width: none; }
+  .copy p { font-size: 16px; max-width: none; }
   /* véu atrás do texto para ele ler bem por cima do dino */
   .copy::before { content: ""; position: absolute; inset: -14vh calc(var(--pad) * -1) 0; z-index: -1; background: linear-gradient(to bottom, transparent, rgba(var(--bg-rgb), .9) 20%, rgba(var(--bg-rgb), .96) 34%); }
   .copy--hero { top: 0; max-height: none; min-height: 100svh; }
@@ -191,12 +195,12 @@ h2 .w > span { display: inline-block; transform: translateY(108%); transition: t
   .ghosts span { font-size: clamp(110px, 40vw, 300px); }
   .hero-title { top: 14svh; }
   .timeline { top: calc(49svh - 84px); padding-top: 30px; } /* logo acima do texto, que no celular ocupa a metade de baixo */
-  .tl__seg { padding: 0 6px; } .tl__seg b { font-size: 9px; letter-spacing: .08em; }
+  .tl__seg { padding: 0 6px; } .tl__seg b { font-size: 10px; letter-spacing: .06em; }
   /* rótulos curtos e o do Yutyrannus à esquerda do traço, para os dois não se sobreporem */
   .tl__mark em span { display: none; }
   .tl__mark--yu em { left: auto; right: 3px; }
-  .callout span { font-size: 10px; }
-  .outro p { font-size: 13px; }
+  .callout span { font-size: 11px; }
+  .outro p { font-size: 15px; }
   .hero-title h1 { font-size: 18vw; }
 }
 /* sem WebGL: só o texto, em coluna legível, sobre o fundo escuro */
