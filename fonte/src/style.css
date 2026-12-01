@@ -111,7 +111,7 @@ h2 { margin: 0 0 14px; font-weight: 900; font-stretch: 78%; font-size: clamp(28p
 .copy p { margin: 0 0 12px; max-width: 42ch; color: rgba(var(--ink-rgb), .84); text-wrap: pretty; text-shadow: 0 1px 14px rgba(var(--bg-rgb), .9); }   /* a sombra do fundo garante a leitura se o dino passar por baixo */
 .copy .meta { font: 400 11px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: rgba(var(--ink-rgb), .68); }
 .copy .num { font-variant-numeric: tabular-nums; }
-.est { font: 600 11px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: rgb(var(--acc-rgb)); border: 1px solid rgba(var(--acc-rgb), .55); padding: 1px 6px; border-radius: 99px; white-space: nowrap; margin-left: 2px; }
+.est { font-style: italic; font-weight: 600; color: rgb(var(--acc-rgb)); text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: .22em; white-space: nowrap; }
 
 /* abertura: o título fica em .hero-title (atrás do dino); aqui só a linha de apoio */
 .copy--hero { top: 0; min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 12vh; width: 100%; }
